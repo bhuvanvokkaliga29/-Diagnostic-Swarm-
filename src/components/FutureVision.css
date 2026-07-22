@@ -1,0 +1,119 @@
+.future-section {
+  background: var(--color-bg-dark);
+}
+
+.vision-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.vision-image-container {
+  position: relative;
+  padding: 1rem;
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.vision-image {
+  width: 100%;
+  border-radius: 16px;
+  display: block;
+}
+
+.holo-overlay {
+  position: absolute;
+  background: rgba(0, 229, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  color: var(--color-cyan);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+.holo-1 {
+  top: 10%;
+  left: 5%;
+  animation: floatHolo 3s infinite alternate;
+}
+
+.holo-2 {
+  bottom: 15%;
+  right: 5%;
+  border-color: rgba(0, 200, 83, 0.3);
+  color: var(--color-emerald);
+  background: rgba(0, 200, 83, 0.1);
+  animation: floatHolo 4s infinite alternate-reverse;
+}
+
+.holo-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(0, 229, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 229, 255, 0.05) 1px, transparent 1px);
+  background-size: 30px 30px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes floatHolo {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-10px); }
+}
+
+.vision-features {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.vision-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bg-cyan-dim { background: rgba(0, 229, 255, 0.1); }
+.bg-emerald-dim { background: rgba(0, 200, 83, 0.1); }
+.bg-gold-dim { background: rgba(255, 193, 7, 0.1); }
+
+.vision-feature h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.vision-feature p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .vision-content {
+    grid-template-columns: 1fr;
+  }
+}

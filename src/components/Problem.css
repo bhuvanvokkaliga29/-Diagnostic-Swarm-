@@ -1,0 +1,124 @@
+.problem-section {
+  background: var(--color-bg-dark);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.section-title {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: var(--color-text-muted);
+  margin-bottom: 4rem;
+}
+
+.problem-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.problem-image-wrapper {
+  position: relative;
+}
+
+.image-container {
+  padding: 1rem;
+  position: relative;
+}
+
+.problem-image {
+  width: 100%;
+  border-radius: 16px;
+  display: block;
+}
+
+.floating-alert {
+  position: absolute;
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.75rem 1.25rem;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  animation: float 4s ease-in-out infinite;
+}
+
+.alert-1 {
+  top: 15%;
+  left: -5%;
+  animation-delay: 0s;
+}
+
+.alert-2 {
+  bottom: 25%;
+  right: -5%;
+  animation-delay: 2s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+.text-red { color: #FF5252; }
+.text-orange { color: #FF9800; }
+
+.problem-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.problem-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  padding: 1.5rem;
+}
+
+.icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bg-red-dim { background: rgba(255, 82, 82, 0.1); }
+.bg-orange-dim { background: rgba(255, 152, 0, 0.1); }
+.bg-yellow-dim { background: rgba(255, 193, 7, 0.1); }
+
+.problem-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.problem-card p {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+  .problem-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .alert-1 { left: 5%; }
+  .alert-2 { right: 5%; }
+}
